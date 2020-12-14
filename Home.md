@@ -25,6 +25,9 @@
   tools and libraries being used.
 - ... and at some point I still want to start implementing real functionality.
 - In line with second bullet - think about using gradle or some other build system instead of CMake.
+  In fact, if conventions are followed well, I don't use any defines and just compile all source files
+  in all the source directories (how to deal with include directories is still to be defined), then
+  switching between build systems should not be a big deal. This should be a target.
 
 
 ## Done
