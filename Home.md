@@ -1,8 +1,5 @@
 # TODO #
 
-- +Build VTK with QT5 support
-- +Build simple app (based on example), which can show something
-  (use for it some vtk source, like cone or text).
 - Work on applicatiin structure. How data is loaded and managed?
   How does it get to the viewer?
 - Make it possible to load some mesh and show it.
@@ -14,3 +11,22 @@
 - Try to integrate volume meshers. Tetgen, gmesh, netgen, openfoam (both: snappyhexmesh and other one - tetrahedral).
 - Search for surface remeshers.
 
+
+# Global Directions #
+
+- Implement initial version of the application, which would provide very basic functionality
+  and initial skeleton of architecture (probably even very poor).
+- Think about build intfrastructure. Describe build on Windows and Linux. Would be nice to setup CI.
+  Would be nice to provide binary (or easily buildable) packages with dependencies. Probably find out
+  how to build not the whole Qt and not the whole VTK, but only the parts, which I use.
+- Think about atuomated tests. This point together with the previous one should enable possibility
+  to upgrade compilers, build toolchanins, library versions etc. This is epsecially relevant,
+  because the development is expected to go quite slowly - most likely much solwer then most of the
+  tools and libraries being used.
+
+
+## Done
+
+- +Build VTK with QT5 support
+- +Build simple app (based on example), which can show something
+  (use for it some vtk source, like cone or text).
