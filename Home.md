@@ -2,6 +2,7 @@
 
 - How Qt model-view architecture works?
 - See TODOs in the source code.
+- Work under Linux.
 - Work on applicatiin structure. How data is loaded and managed?
   How does it get to the viewer?
 - Make it possible to load some mesh and show it.
