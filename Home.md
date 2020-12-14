@@ -31,6 +31,12 @@ Maybe
   In fact, if conventions are followed well, I don't use any defines and just compile all source files
   in all the source directories (how to deal with include directories is still to be defined), then
   switching between build systems should not be a big deal. This should be a target.
+- Try to structure the implementation that it can later be done scriptable. Probably expose python or
+  some other high level API.
+
+
+- Check Java wrapper of VTK. Try it. Maybe we could use it with gradle? Maybe we could do scription
+  for our app in gradle or Java.
 
 
 ## Done
