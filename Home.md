@@ -23,6 +23,8 @@
   to upgrade compilers, build toolchanins, library versions etc. This is epsecially relevant,
   because the development is expected to go quite slowly - most likely much solwer then most of the
   tools and libraries being used.
+- ... and at some point I still want to start implementing real functionality.
+- In line with second bullet - think about using gradle or some other build system instead of CMake.
 
 
 ## Done
