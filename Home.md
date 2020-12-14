@@ -11,6 +11,9 @@
 - Try to integrate volume meshers. Tetgen, gmesh, netgen, openfoam (both: snappyhexmesh and other one - tetrahedral).
 - Search for surface remeshers.
 
+Maybe
+- ? Maybe: Build or install Qt6. Try to build VTK with it. Try to build this app with those dependencies.
+
 
 # Global Directions #
 
