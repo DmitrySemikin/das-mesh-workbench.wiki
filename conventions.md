@@ -24,7 +24,8 @@ and easy to migrate to other build system. For this:
   and they should be added to the project, compiled and linked normally.
 * For now we don't use any defines, except maybe DEBUG, which is automatically
   defined in Debug configuration. If the neccessity comes, which we cannot resolve
-  we can reconsider.
+  we can reconsider. The idea is, that we never need to pass any defines as compiler
+  command line options.
 
 
 ## Code style ##
@@ -34,6 +35,16 @@ and easy to migrate to other build system. For this:
 * We don't use namespaces (except unnamed namespace for class private implementations).
 * Alignment to words on the previous line may be considered acceptable in certain cases.
 * All global symbols (class names, constants, functions etc.) must have prefix `Dmw` (or `dmw`).
+* We don't use macros (except maybe header guards - I did not decide yet). Of course use of
+  external macros is allowed - this we cannot control.
+* Header guards or `#pragma once`? I did not decide yet. If header guards are used, they must
+  use file-name (including casing) with dot replaced by underscore, e.g.
+```C++
+#ifndef DmwMyClass_hxx
+#define DmwMyClass_hxx
+//...
+#endif // DmwMyClass_hxx
+```
 * We mostly use java-style code. Example below illustrates this and some other aspects:
 
 ```C++
