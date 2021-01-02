@@ -58,6 +58,27 @@ DmwSomeClass const & dmwSomeGlobalFunction(
 }
 ```
 
+Example of class declaration:
+
+```C++
+class DmwMainWindow : public QMainWindow
+{
+    Q_OBJECT
+
+public:
+    DmwMainWindow();
+    ~DmwMainWindow() override;
+
+private slots:
+    virtual void slotExit();
+
+private:
+    void create3dText();
+
+private:
+    Ui_DmwMainWindow * ui;
+};
+```
 
 ----------
 [Home](home)
