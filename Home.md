@@ -2,9 +2,6 @@
 
 - How Qt model-view architecture works?
 - See TODOs in the source code.
-- Work under Linux.
-- Work on applicatiin structure. How data is loaded and managed?
-  How does it get to the viewer?
 - Make it possible to load some mesh and show it.
 - Add possibility to save and load the mesh using native vtk
   format
@@ -13,6 +10,12 @@
 - Think, how to add possibility to group elements (or mayne also nodes and edges).
 - Try to integrate volume meshers. Tetgen, gmesh, netgen, openfoam (both: snappyhexmesh and other one - tetrahedral).
 - Search for surface remeshers.
+- Do performance estimations. Check, how fast can a tetra-mesh be loaded with 1M 10M 100M elements.
+- Replace all occurances std::string and char with u32string and char32_t
+- Think, how to introduce automated tests
+- Think, how to integrate some interpreter (python? java+groovy?)
+- Think, how to separate GUI and kernel and introduce client-server architecture.
+- Think, how to introduce parallelism (MPI?), what can be parallelized etc.
 
 Maybe
 - ? Maybe: Build or install Qt6. Try to build VTK with it. Try to build this app with those dependencies.
