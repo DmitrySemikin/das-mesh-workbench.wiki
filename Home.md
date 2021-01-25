@@ -1,8 +1,9 @@
 # TODO #
 
 - Simple integration of tetgen. Import surface or tet mesh.
-  Write tetgen input file. Run tetgen with glibal settings.
-  Read resulting mesh and replace original one.
+  - Write tetgen input file.
+  - Run tetgen with global settings.
+  - Read resulting mesh and replace original one.
 - Basic viewer capabilities. Visualisation modes.
 - Model with multiple mesh pieces (also multiple actors).
   Tree. Maybe property window.
