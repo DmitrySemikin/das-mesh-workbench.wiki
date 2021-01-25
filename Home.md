@@ -1,8 +1,17 @@
 # TODO #
 
+- Simple integration of tetgen. Import surface or tet mesh.
+  Write tetgen input file. Run tetgen with glibal settings.
+  Read resulting mesh and replace original one.
+- Basic viewer capabilities. Visualisation modes.
+- Model with multiple mesh pieces (also multiple actors).
+  Tree. Maybe property window.
+- Deeper Tetgen integration. Background meshes. Local sizes.
+  Loading input and output meshes simultaneously
 - How Qt model-view architecture works?
+- More advanced viewer features. Sections and spatial element
+  filters.
 - See TODOs in the source code.
-- Make it possible to load some mesh and show it.
 - Add possibility to save and load the mesh using native vtk
   format
 - Add possibility to import surface meshes using existing
