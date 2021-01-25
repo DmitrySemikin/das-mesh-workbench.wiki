@@ -4,6 +4,8 @@
   - Write tetgen input file.
   - Run tetgen with global settings.
   - Read resulting mesh and replace original one.
+- Integrate some logging capabilities.
+- Integrate some profiling capabilities.
 - Basic viewer capabilities. Visualisation modes.
 - Model with multiple mesh pieces (also multiple actors).
   Tree. Maybe property window. How Qt model-view architecture
