@@ -6,10 +6,10 @@
   - Read resulting mesh and replace original one.
 - Basic viewer capabilities. Visualisation modes.
 - Model with multiple mesh pieces (also multiple actors).
-  Tree. Maybe property window.
+  Tree. Maybe property window. How Qt model-view architecture
+  works?
 - Deeper Tetgen integration. Background meshes. Local sizes.
-  Loading input and output meshes simultaneously
-- How Qt model-view architecture works?
+  Loading input and output meshes simultaneously 
 - More advanced viewer features. Sections and spatial element
   filters.
 - See TODOs in the source code.
