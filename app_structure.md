@@ -34,3 +34,9 @@ be only exposed via `Model`, then we need some way of creating it. And this mean
 need some way of supplying geometrical information to it. It can be done in the form
 of `vtkUnstructuredGrid`. But then one of the questions is: should it be copied by
 the `Model`? Or should `Model` just incorporate given object?
+
+Probably the answer is, that the mesh should be copied. This would also resolve the
+question, if it is allowed to have two `MeshChunk`s, which rever to the same
+`vtkUnstructuredGrid` object? If we copy `vtkUnstructuredGrid` on creation, then
+this quesion is not relevant anymore - all `MeshChunk`s created by the `Model`
+will have distinkt underlying `vtkUnstrcuturedGrid` objects.
