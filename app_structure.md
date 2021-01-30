@@ -40,3 +40,5 @@ question, if it is allowed to have two `MeshChunk`s, which rever to the same
 `vtkUnstructuredGrid` object? If we copy `vtkUnstructuredGrid` on creation, then
 this quesion is not relevant anymore - all `MeshChunk`s created by the `Model`
 will have distinkt underlying `vtkUnstrcuturedGrid` objects.
+
+How fast ist the `vtkUnstructuredGrid::DeepCopy()`? for 1M, 10M, 100M, 1G elements?
