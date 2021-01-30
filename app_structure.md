@@ -33,4 +33,4 @@ Mesh geometry information is relatively complex. If we want to the whole `MeshCh
 be only exposed via `Model`, then we need some way of creating it. And this means, we
 need some way of supplying geometrical information to it. It can be done in the form
 of `vtkUnstructuredGrid`. But then one of the questions is: should it be copied by
-the model? Or should `Model` just used given object?
+the `Model`? Or should `Model` just incorporate given object?
