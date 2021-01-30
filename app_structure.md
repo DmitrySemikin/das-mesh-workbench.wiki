@@ -28,3 +28,9 @@ Should it be possible to have `MeshChunk`, which does not belong to the Model?
 Should it be possible to have direct reference (e.g. pointer) to `MeshChuck` independently
 of model and be able to operate on it (e.g. modify it)? Or should the modification
 interface be only exposed via `Model`?
+
+Mesh geometry information is relatively complex. If we want to the whole `MeshChunk` interface
+be only exposed via `Model`, then we need some way of creating it. And this means, we
+need some way of supplying geometrical information to it. It can be done in the form
+of `vtkUnstructuredGrid`. But then one of the questions is: should it be copied by
+the model? Or should `Model` just used given object?
