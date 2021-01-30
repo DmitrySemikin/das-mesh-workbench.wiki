@@ -24,3 +24,7 @@ Core classes:
 `MeshChunks` may be shown and hidden (only makes sense in the context of the `Model`).
 
 Should it be possible to have `MeshChunk`, which does not belong to the Model?
+
+Should it be possible to have direct reference (e.g. pointer) to `MeshChuck` independently
+of model and be able to operate on it (e.g. modify it)? Or should the modification
+interface be only exposed via `Model`?
